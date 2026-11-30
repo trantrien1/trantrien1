@@ -9,6 +9,7 @@ class WhoAmI:
     focus       = ["AI for Security", "Offensive Security", "Malware Analysis"]
     researching = "Using machine learning to detect malware & threats"
     learning    = ["OSCP techniques", "Web exploitation", "Adversarial ML"]
+    curious     = ["LLM security", "Intrusion detection with ML"]
     motto       = "Security is a journey, not a destination."
 ```
 
@@ -31,16 +32,6 @@ class WhoAmI:
 | **Networking** | Wireshark, Tcpdump, Nmap |
 | **Automation / Scripting** | Python, Bash |
 | **Platforms** | Linux (Kali, Parrot), Docker |
-
-## 🔬 Where AI meets Security
-
-| | Area | What I explore |
-|---|------|----------------|
-| 🦠 | **ML Malware Detection** | Classifying malicious files & apps from static / behavioral features |
-| 🚨 | **Anomaly & Intrusion Detection** | Spotting attacks in network traffic and logs with ML |
-| 🎭 | **Adversarial ML** | Evasion & poisoning attacks, and how to defend models |
-| 💬 | **LLM Security** | Prompt injection, jailbreaks, OWASP Top 10 for LLM apps |
-| 🕵️ | **AI-assisted Red Teaming** | Automating recon & triage with AI tools |
 
 ## 📊 GitHub Analytics
 
